@@ -1281,3 +1281,10 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-29 17:00
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+

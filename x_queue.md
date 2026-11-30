@@ -1317,3 +1317,19 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-29 21:18
+```
+🟡 XAUUSD | AXION Gold Market Update
+⏱️ 02:18 GMT | Price 3,663
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: n/a
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,678 / 3,690
+📍 S: 3,620 / 3,607
+📆 PDH 3,685 | PDL 3,558
+⚙️ RSI 61 | ATR 22.37 | Vol: Normal ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

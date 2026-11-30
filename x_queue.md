@@ -1310,3 +1310,10 @@ Shows consumer spending power and confidence, a major driver of economic growth.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-29 19:55
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -1288,3 +1288,25 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-29 18:20
+```
+JPY Retail Sales m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-29 18:20
+```
+🚨 NEWS ALERT | JPY Retail Sales m/m
+⏰ Release: 23:50 GMT
+
+💡 WHAT IT IS
+Shows consumer spending power and confidence, a major driver of economic growth.
+
+🟢 POSITIVE for JPY - Stronger / more hawkish than expected
+📈 JPY stronger. USDJPY tends to fall.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

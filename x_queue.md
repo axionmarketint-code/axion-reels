@@ -1498,3 +1498,26 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-30 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 26,915 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 54 | R 26,986 | S 26,870
+
+🔵 SP500 7,327 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 52 | R 7,334 | S 7,302
+
+🟠 BTCUSD 59,011 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-30 10:37
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+

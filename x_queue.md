@@ -1454,3 +1454,47 @@ A market-moving economic release for this currency.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-30 09:31
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-30 09:31
+```
+🔵 SP500 ▲ +26.6 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 7,329 → 7,355
+
+📰 Nearby news: 14:45 GMT USD MNI Chicago Business Barometer
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-30 09:57
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-30 09:57
+```
+🟡 XAUUSD ▲ +251.7 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 3,626 → 3,651
+
+📰 Nearby news: 14:45 GMT USD MNI Chicago Business Barometer
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

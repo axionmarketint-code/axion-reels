@@ -1364,3 +1364,26 @@ London: -0.01% | 3,651–3,662 | inside Asia range
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-30 04:55
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-30 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.09029 | 🔴 BEARISH 0/10
+   H1 ▼ H4 ▼ D1 ▼ | RSI 28 | R 1.09203 | S 1.08958
+
+💱 GBPUSD 1.30645 | 🔴 BEARISH 0/10
+   H1 ▼ H4 ▼ D1 ▼ | RSI 33 | R 1.30907 | S 1.30538
+
+💱 USDJPY 159.752 | 🟢 BULLISH 10/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

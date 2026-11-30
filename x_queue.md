@@ -1432,3 +1432,25 @@ London: -0.51% | 59,001–59,847 | broke Asia low
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-30 09:15
+```
+USD MNI Chicago Business Barometer - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-11-30 09:15
+```
+🚨 NEWS ALERT | USD MNI Chicago Business Barometer
+⏰ Release: 14:45 GMT
+📊 Forecast: 60.90
+📋 Previous: 55.30
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

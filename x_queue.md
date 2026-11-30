@@ -1333,3 +1333,19 @@ London: n/a
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-11-30 01:30
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,660 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 56 | R 3,678 | S 3,620
+
+🔵 NAS100 27,111 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 65 | R 27,374 | S 27,044
+
+🔵 SP500 7,364 | ⚪ NEUTRAL 5/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

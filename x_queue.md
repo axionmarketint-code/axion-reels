@@ -1596,3 +1596,64 @@ Measures price pressure in the economy. It drives interest-rate expectations, wh
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-01 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.09242 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 62 | R 1.09416 | S 1.09034
+
+💱 GBPUSD 1.30897 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 64 | R 1.30907 | S 1.30804
+
+💱 USDJPY 159.749 | 🟢 BULLISH 9/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,666
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: +0.44% | 3,641–3,670 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,678 / 3,690
+📍 S: 3,647 / 3,620
+📆 PDH 3,705 | PDL 3,609 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,302
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +0.54% | 27,096–27,400 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▼
+📍 R: 27,536 / 27,786
+📍 S: 27,253 / 27,020
+📆 PDH 27,213 | PDL 26,743 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 61,223
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: +0.88% | 60,564–61,494 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 61,615 / 61,905
+📍 S: 61,059 / 60,756
+📆 PDH 60,644 | PDL 57,864 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

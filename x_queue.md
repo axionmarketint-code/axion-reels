@@ -1560,3 +1560,39 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-01 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,646
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: -0.11% | 3,641–3,652 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,661 / 3,678
+📍 S: 3,620 / 3,609
+📆 PDH 3,705 | PDL 3,609 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 04:30
+```
+EUR CPI y/y - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 04:30
+```
+🚨 NEWS ALERT | EUR CPI y/y
+⏰ Release: 10:00 GMT
+📊 Forecast: 3.60%
+📋 Previous: 4.00%
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

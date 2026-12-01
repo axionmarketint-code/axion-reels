@@ -1790,3 +1790,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-01 10:04
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 10:04
+```
+💱 EURUSD ▼ -15.1 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 1.08834 → 1.08683
+
+📰 Nearby news: 14:45 GMT USD S&P Global Manufacturing PMI
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 10:06
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 10:06
+```
+💱 GBPUSD ▼ -18.9 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 1.30316 → 1.30127
+
+📰 Nearby news: 14:45 GMT USD S&P Global Manufacturing PMI
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -1657,3 +1657,39 @@ London: +0.88% | 60,564–61,494 | broke Asia high
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-01 08:03
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:15
+```
+USD S&P Global Manufacturing PMI - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:15
+```
+🚨 NEWS ALERT | USD S&P Global Manufacturing PMI
+⏰ Release: 14:45 GMT
+📊 Forecast: 55.20
+📋 Previous: 55.90
+
+💡 WHAT IT IS
+A survey-based gauge of business conditions and a leading indicator of growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:30
+```
+USD ISM Manufacturing PMI - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

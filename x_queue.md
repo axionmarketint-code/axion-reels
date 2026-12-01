@@ -1737,3 +1737,56 @@ USD JOLTS Job Openings - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-01 09:30
+```
+🚨 NEWS ALERT | USD JOLTS Job Openings
+⏰ Release: 15:00 GMT
+📊 Forecast: 7.04
+📋 Previous: 7.52
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:48
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:48
+```
+🟠 BTCUSD ▲ +638.7 pips in 5 min
+📊 Range 1.7x the H1 ATR
+📍 60,566 → 61,205
+
+📰 Nearby news: 14:45 GMT USD S&P Global Manufacturing PMI
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,357 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▼ | RSI 64 | R 27,536 | S 27,253
+
+🔵 SP500 7,398 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▼ | RSI 64 | R 7,426 | S 7,347
+
+🟠 BTCUSD 60,891 | ⚪ NEUTRAL 5/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

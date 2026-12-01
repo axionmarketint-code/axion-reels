@@ -1693,3 +1693,47 @@ USD ISM Manufacturing PMI - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-01 09:30
+```
+🚨 NEWS ALERT | USD ISM Manufacturing PMI
+⏰ Release: 15:00 GMT
+📊 Forecast: 55.10
+📋 Previous: 55.50
+
+💡 WHAT IT IS
+A survey-based gauge of business conditions and a leading indicator of growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:30
+```
+USD ISM Manufacturing Prices Paid - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:30
+```
+🚨 NEWS ALERT | USD ISM Manufacturing Prices Paid
+⏰ Release: 15:00 GMT
+📊 Forecast: 73.20
+📋 Previous: 75.20
+
+💡 WHAT IT IS
+A survey-based gauge of business conditions and a leading indicator of growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-01 09:30
+```
+USD JOLTS Job Openings - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -1924,3 +1924,26 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-02 03:01
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,626
+
+📊 Bias: BEARISH 3/10 🔴
+London: +0.36% | 3,613–3,626 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,631 / 3,647
+📍 S: 3,620 / 3,611
+📆 PDH 3,677 | PDL 3,587
+⚙️ RSI 50 | ATR 15.87 | Vol: Low ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

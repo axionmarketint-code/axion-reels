@@ -2058,3 +2058,37 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-02 09:35
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 09:36
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 10:00
+```
+USD EIA Crude Oil Stocks Change - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 10:00
+```
+🚨 NEWS ALERT | USD EIA Crude Oil Stocks Change
+⏰ Release: 15:30 GMT
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

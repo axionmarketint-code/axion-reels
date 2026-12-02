@@ -2092,3 +2092,19 @@ A market-moving economic release for this currency.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-02 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,415 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 57 | R 27,592 | S 27,254
+
+🔵 SP500 7,420 | 🟢 BULLISH 8/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 64 | R 7,425 | S 7,377
+
+🟠 BTCUSD 59,571 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

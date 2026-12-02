@@ -2015,3 +2015,46 @@ USD ADP Nonfarm Employment Change - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-02 07:45
+```
+🚨 NEWS ALERT | USD ADP Nonfarm Employment Change
+⏰ Release: 13:15 GMT
+📊 Forecast: 88.00
+📋 Previous: 86.00
+
+💡 WHAT IT IS
+Measures the strength of the labour market, a key input for central-bank policy and economic growth.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 08:12
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 08:12
+```
+💱 USDJPY ▼ -21.0 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 161.299 → 161.089
+
+📰 Nearby news: 13:15 GMT USD ADP Nonfarm Employment Change
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 08:59
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

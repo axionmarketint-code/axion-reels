@@ -1963,3 +1963,55 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-02 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,638
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: +0.69% | 3,613–3,640 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,647 / 3,661
+📍 S: 3,620 / 3,611
+📆 PDH 3,677 | PDL 3,587 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,392
+
+📊 Bias: BULLISH 7/10 🟢
+London: +0.48% | 27,223–27,422 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 27,592
+📍 S: 27,254 / 27,120
+📆 PDH 27,592 | PDL 27,017 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 59,998
+
+📊 Bias: BEARISH 2/10 🔴
+London: -0.30% | 59,575–60,738 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 60,089 / 60,644
+📍 S: 59,911 / 59,588
+📆 PDH 61,494 | PDL 58,782 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-02 07:45
+```
+USD ADP Nonfarm Employment Change - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -2161,3 +2161,39 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-03 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,656
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: -0.22% | 3,654–3,666 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,661 / 3,677
+📍 S: 3,647 / 3,620
+📆 PDH 3,680 | PDL 3,571 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 03:47
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 04:39
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 04:39
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

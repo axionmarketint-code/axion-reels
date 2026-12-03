@@ -2356,3 +2356,19 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-03 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,743 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▼ | RSI 62 | R 3,778 | S 3,647
+
+🔵 NAS100 27,639 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 59 | R 27,773 | S 27,254
+
+🔵 SP500 7,414 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

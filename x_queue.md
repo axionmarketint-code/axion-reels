@@ -2281,3 +2281,47 @@ USD S&P Global Services PMI - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-03 09:15
+```
+🚨 NEWS ALERT | USD S&P Global Services PMI
+⏰ Release: 14:45 GMT
+📊 Forecast: 59.90
+📋 Previous: 58.80
+
+💡 WHAT IT IS
+A survey-based gauge of business conditions and a leading indicator of growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 09:30
+```
+USD ISM Non-Manufacturing PMI - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 09:30
+```
+🚨 NEWS ALERT | USD ISM Non-Manufacturing PMI
+⏰ Release: 15:00 GMT
+📊 Forecast: 55.20
+📋 Previous: 54.50
+
+💡 WHAT IT IS
+A survey-based gauge of business conditions and a leading indicator of growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 09:30
+```
+USD ISM Non-Manufacturing Prices Paid - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

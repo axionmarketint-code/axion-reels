@@ -2227,3 +2227,57 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-03 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,749
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +2.32% | 3,648–3,757 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: n/a
+📍 S: 3,647 / 3,620
+📆 PDH 3,680 | PDL 3,571
+⚙️ RSI 70 | ATR 25.28 | Vol: High ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,032
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: -1.55% | 27,009–27,508 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 27,058 / 27,138
+📍 S: 26,999 / 26,845
+📆 PDH 27,532 | PDL 27,214 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 51,921
+
+📊 Bias: BEARISH 1/10 🔴
+London: -7.55% | 50,992–56,464 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 59,451 / 60,147
+📍 S: n/a
+📆 PDH 60,738 | PDL 58,965
+⚙️ RSI 12 | ATR 1006.80 | Vol: High ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 09:15
+```
+USD S&P Global Services PMI - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

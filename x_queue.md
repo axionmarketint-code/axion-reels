@@ -2325,3 +2325,34 @@ USD ISM Non-Manufacturing Prices Paid - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-03 09:30
+```
+🚨 NEWS ALERT | USD ISM Non-Manufacturing Prices Paid
+⏰ Release: 15:00 GMT
+📊 Forecast: 69.80
+📋 Previous: 73.00
+
+💡 WHAT IT IS
+A survey-based gauge of business conditions and a leading indicator of growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-03 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,478 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 56 | R 27,532 | S 27,254
+
+🔵 SP500 7,384 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 48 | R 7,419 | S 7,377
+
+🟠 BTCUSD 52,884 | 🔴 BEARISH 1/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

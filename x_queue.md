@@ -2403,3 +2403,19 @@ London: +0.34% | 3,631–3,647 | inside Asia range
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-04 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.08033 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 41 | R 1.08311 | S n/a
+
+💱 GBPUSD 1.29311 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 25 | R 1.29728 | S n/a
+
+💱 USDJPY 161.027 | 🟢 BULLISH 9/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

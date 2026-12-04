@@ -2552,3 +2552,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-04 08:30
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:30
+```
+💱 EURUSD ▲ +31.4 pips in 5 min
+📊 Range 3.0x the H1 ATR
+📍 1.08039 → 1.08353
+
+📰 Nearby news: 13:30 GMT USD Unemployment Rate
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:30
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:30
+```
+💱 GBPUSD ▲ +35.9 pips in 5 min
+📊 Range 2.7x the H1 ATR
+📍 1.29500 → 1.29859
+
+📰 Nearby news: 13:30 GMT USD Unemployment Rate
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

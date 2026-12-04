@@ -2464,3 +2464,47 @@ London: +3.40% | 50,105–52,462 | broke Asia low
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-04 08:00
+```
+USD Unemployment Rate - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:00
+```
+🚨 NEWS ALERT | USD Unemployment Rate
+⏰ Release: 13:30 GMT
+📊 Forecast: 4.10%
+📋 Previous: 4.10%
+
+💡 WHAT IT IS
+Measures the strength of the labour market, a key input for central-bank policy and economic growth.
+
+🟢 POSITIVE for USD - LOWER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:00
+```
+USD Nonfarm Payrolls - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:00
+```
+🚨 NEWS ALERT | USD Nonfarm Payrolls
+⏰ Release: 13:30 GMT
+📊 Forecast: 37.00
+📋 Previous: 165.00
+
+💡 WHAT IT IS
+Measures the strength of the labour market, a key input for central-bank policy and economic growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

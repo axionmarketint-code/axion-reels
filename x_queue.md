@@ -2596,3 +2596,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-04 08:30
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:30
+```
+💱 USDJPY ▼ -54.9 pips in 5 min
+📊 Range 3.8x the H1 ATR
+📍 161.035 → 160.486
+
+📰 Nearby news: 13:30 GMT USD Unemployment Rate
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:59
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:59
+```
+🔵 SP500 ▼ -27.9 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 7,390 → 7,362
+
+📰 Nearby news: 13:30 GMT USD Unemployment Rate
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

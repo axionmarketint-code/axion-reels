@@ -2508,3 +2508,47 @@ Measures the strength of the labour market, a key input for central-bank policy 
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-04 08:00
+```
+USD Average Hourly Earnings m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:00
+```
+🚨 NEWS ALERT | USD Average Hourly Earnings m/m
+⏰ Release: 13:30 GMT
+📊 Forecast: 0.20%
+📋 Previous: 0.40%
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:30
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-04 08:30
+```
+🟡 XAUUSD ▲ +324.4 pips in 5 min
+📊 Range 1.9x the H1 ATR
+📍 3,636 → 3,669
+
+📰 Nearby news: 13:30 GMT USD Unemployment Rate
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

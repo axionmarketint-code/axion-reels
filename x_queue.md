@@ -2804,3 +2804,48 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-07 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,758
+
+📊 Bias: BULLISH 7/10 🟢
+London: -0.27% | 3,755–3,798 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 3,778 / 3,798
+📍 S: 3,755 / 3,647
+📆 PDH 3,797 | PDL 3,631 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-07 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 26,681
+
+📊 Bias: BEARISH 2/10 🔴
+London: -0.45% | 26,663–26,944 | inside Asia range
+📈 Trend: H1 ▼ | H4 ▬ | D1 ▼
+📍 R: 26,835 / 27,058
+📍 S: 26,613 / 26,179
+📆 PDH 27,718 | PDL 26,802 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-07 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 47,157
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: -1.48% | 47,092–48,751 | broke Asia high
+📈 Trend: H1 ▲ | H4 ▬ | D1 ▼
+📍 R: 47,302 / 52,672
+📍 S: 45,547 / 43,411
+📆 PDH 47,302 | PDL 42,534 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

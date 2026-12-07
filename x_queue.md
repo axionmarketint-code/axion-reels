@@ -2895,3 +2895,25 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-07 18:20
+```
+JPY GDP q/q - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-07 18:20
+```
+🚨 NEWS ALERT | JPY GDP q/q
+⏰ Release: 23:50 GMT
+📊 Forecast: 0.00%
+📋 Previous: 0.00%
+
+💡 WHAT IT IS
+Measures the size and speed of economic growth. Stronger growth usually supports the currency.
+
+🟢 POSITIVE for JPY - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

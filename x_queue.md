@@ -2736,3 +2736,19 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-07 01:30
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,769 | 🟢 BULLISH 7/10
+   H1 ▲ H4 ▲ D1 ▬ | RSI 54 | R 3,778 | S 3,755
+
+🔵 NAS100 26,708 | 🔴 BEARISH 2/10
+   H1 ▼ H4 ▬ D1 ▼ | RSI 35 | R 26,835 | S 26,613
+
+🔵 SP500 7,276 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

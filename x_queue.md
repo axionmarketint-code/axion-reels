@@ -2788,3 +2788,19 @@ Central-bank policy or guidance. Tone and rate expectations can reprice currenci
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-07 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.08567 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 65 | R 1.08593 | S 1.08519
+
+💱 GBPUSD 1.29982 | ⚪ NEUTRAL 5/10
+   H1 ▲ H4 ▬ D1 ▼ | RSI 56 | R 1.30106 | S 1.29757
+
+💱 USDJPY 160.396 | ⚪ NEUTRAL 4/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

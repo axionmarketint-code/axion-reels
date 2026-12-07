@@ -2752,3 +2752,39 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-07 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,790
+
+📊 Bias: BULLISH 8/10 🟢
+London: +0.57% | 3,768–3,796 | inside Asia range
+📈 Trend: H1 ▲ | H4 ▲ | D1 ▬
+📍 R: 3,823
+📍 S: 3,755 / 3,647
+📆 PDH 3,797 | PDL 3,631
+⚙️ RSI 58 | ATR 19.49 | Vol: Normal ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-07 03:45
+```
+GBP BoE Governor Bailey Speech - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-07 03:45
+```
+🚨 NEWS ALERT | GBP BoE Governor Bailey Speech
+⏰ Release: 09:15 GMT
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+
+🟢 POSITIVE for GBP - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

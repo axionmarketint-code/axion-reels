@@ -3016,3 +3016,40 @@ London: +0.47% | 47,255–48,160 | broke Asia high
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 09:47
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-08 09:58
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-08 09:58
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-08 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 26,630 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 48 | R 26,737 | S 26,613
+
+🔵 SP500 7,250 | 🔴 BEARISH 1/10
+   H1 ▼ H4 ▼ D1 ▼ | RSI 46 | R 7,274 | S 7,224
+
+🟠 BTCUSD 46,722 | 🔴 BEARISH 3/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

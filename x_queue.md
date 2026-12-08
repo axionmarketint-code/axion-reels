@@ -3053,3 +3053,23 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 12:30
+```
+USD 10-Year Note Auction - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-08 12:30
+```
+🚨 NEWS ALERT | USD 10-Year Note Auction
+⏰ Release: 18:00 GMT
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

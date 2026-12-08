@@ -2924,3 +2924,19 @@ JPY GDP q/q: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 01:30
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,786 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 54 | R 3,789 | S 3,762
+
+🔵 NAS100 26,701 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 53 | R 26,835 | S 26,681
+
+🔵 SP500 7,260 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

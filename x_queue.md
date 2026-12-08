@@ -2917,3 +2917,10 @@ Measures the size and speed of economic growth. Stronger growth usually supports
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-07 18:51
+```
+JPY GDP q/q: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

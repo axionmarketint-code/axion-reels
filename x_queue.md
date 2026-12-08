@@ -3073,3 +3073,19 @@ A market-moving economic release for this currency.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,761 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 45 | R 3,778 | S 3,757
+
+🔵 NAS100 26,689 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 54 | R 26,737 | S 26,613
+
+🔵 SP500 7,260 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

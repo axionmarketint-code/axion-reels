@@ -3089,3 +3089,27 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 18:20
+```
+JPY BoJ L Money Stock y/y - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-08 18:20
+```
+🚨 NEWS ALERT | JPY BoJ L Money Stock y/y
+⏰ Release: 23:50 GMT
+📊 Forecast: 4.10%
+📋 Previous: 4.10%
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for JPY - HIGHER than forecast
+📈 JPY stronger. USDJPY tends to fall.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

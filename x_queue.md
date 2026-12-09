@@ -3179,3 +3179,46 @@ EUR ECB President Lagarde Speech - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 03:40
+```
+🚨 NEWS ALERT | EUR ECB President Lagarde Speech
+⏰ Release: 09:10 GMT
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+
+🟢 POSITIVE for EUR - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 05:22
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 05:22
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.08704 | ⚪ NEUTRAL 5/10
+   H1 ▲ H4 ▬ D1 ▼ | RSI 55 | R 1.08729 | S 1.08632
+
+💱 GBPUSD 1.30235 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 61 | R 1.30347 | S 1.30142
+
+💱 USDJPY 161.239 | 🟢 BULLISH 9/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

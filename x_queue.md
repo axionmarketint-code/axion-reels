@@ -3274,3 +3274,39 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 07:39
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 09:30
+```
+USD Existing Home Sales - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 09:30
+```
+🚨 NEWS ALERT | USD Existing Home Sales
+⏰ Release: 15:00 GMT
+📊 Forecast: 3.86
+📋 Previous: 3.75
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 09:32
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+

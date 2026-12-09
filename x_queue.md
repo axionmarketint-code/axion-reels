@@ -3310,3 +3310,56 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 09:32
+```
+🔵 NAS100 ▲ +153.2 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 26,586 → 26,740
+
+📰 Nearby news: 15:00 GMT USD Existing Home Sales
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 09:34
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 09:34
+```
+🔵 SP500 ▲ +20.3 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 7,243 → 7,264
+
+📰 Nearby news: 15:00 GMT USD Existing Home Sales
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 26,861 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 66 | R 26,944 | S 26,845
+
+🔵 SP500 7,288 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 66 | R 7,321 | S 7,276
+
+🟠 BTCUSD 50,605 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

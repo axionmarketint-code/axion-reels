@@ -3143,3 +3143,39 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 02:08
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 02:08
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,758
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: -0.31% | 3,757–3,769 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 3,778 / 3,789
+📍 S: 3,755 / 3,737
+📆 PDH 3,801 | PDL 3,755 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 03:40
+```
+EUR ECB President Lagarde Speech - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

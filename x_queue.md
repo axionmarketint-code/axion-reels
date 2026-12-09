@@ -3449,3 +3449,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:00
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+💱 GBPUSD ▼ -18.8 pips in 5 min
+📊 Range 1.8x the H1 ATR
+📍 1.30385 → 1.30197
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+🔵 SP500 ▼ -28.4 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 7,256 → 7,228
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

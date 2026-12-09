@@ -3405,3 +3405,47 @@ Central-bank policy or guidance. Tone and rate expectations can reprice currenci
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:00
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+🟡 XAUUSD ▼ -248.9 pips in 5 min
+📊 Range 1.8x the H1 ATR
+📍 3,783 → 3,758
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+💱 EURUSD ▼ -18.4 pips in 5 min
+📊 Range 2.0x the H1 ATR
+📍 1.08704 → 1.08520
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

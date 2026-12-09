@@ -3113,3 +3113,10 @@ A market-moving economic release for this currency.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 18:50
+```
+JPY BoJ L Money Stock y/y: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

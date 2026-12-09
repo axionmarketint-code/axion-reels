@@ -3535,3 +3535,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:06
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:06
+```
+🔵 NAS100 ▼ -137.5 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 26,742 → 26,605
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:06
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:06
+```
+🟠 BTCUSD ▼ -962.4 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 50,695 → 49,733
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

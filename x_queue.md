@@ -3120,3 +3120,10 @@ JPY BoJ L Money Stock y/y: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-08 20:07
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

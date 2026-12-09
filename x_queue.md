@@ -3363,3 +3363,45 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 10:00
+```
+USD EIA Crude Oil Stocks Change - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 10:00
+```
+🚨 NEWS ALERT | USD EIA Crude Oil Stocks Change
+⏰ Release: 15:30 GMT
+📊 Forecast: 3.03
+📋 Previous: 3.29
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 13:30
+```
+USD Fed Interest Rate Decision - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 13:30
+```
+🚨 NEWS ALERT | USD Fed Interest Rate Decision
+⏰ Release: 19:00 GMT
+📋 Previous: 4.00%
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

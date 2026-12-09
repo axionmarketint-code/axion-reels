@@ -3493,3 +3493,45 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:00
+```
+USD FOMC Press Conference - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:00
+```
+🚨 NEWS ALERT | USD FOMC Press Conference
+⏰ Release: 19:30 GMT
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:01
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:01
+```
+💱 USDJPY ▲ +20.9 pips in 5 min
+📊 Range 1.8x the H1 ATR
+📍 161.243 → 161.452
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

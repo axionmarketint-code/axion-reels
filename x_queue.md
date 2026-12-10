@@ -3792,3 +3792,49 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 16:40
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 16:40
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,775 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 48 | R 3,784 | S 3,769
+
+🔵 NAS100 26,555 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 47 | R 26,737 | S 26,477
+
+🔵 SP500 7,219 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,766
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +0.02% | 3,756–3,768 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 3,778 / 3,798
+📍 S: 3,762 / 3,737
+📆 PDH 3,854 | PDL 3,718
+⚙️ RSI 45 | ATR 35.08 | Vol: High ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

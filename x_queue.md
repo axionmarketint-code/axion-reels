@@ -4075,3 +4075,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-10 08:32
+```
+🔵 SP500 ▼ -25.5 pips in 5 min
+📊 Range 1.8x the H1 ATR
+📍 7,237 → 7,211
+
+📰 Nearby news: 13:30 GMT USD CPI m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:32
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:32
+```
+🔵 NAS100 ▼ -140.5 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 26,728 → 26,588
+
+📰 Nearby news: 13:30 GMT USD CPI m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:32
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

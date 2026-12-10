@@ -3755,3 +3755,40 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 15:20
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 15:20
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 15:44
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,846 | 🟢 BULLISH 8/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 73 | R n/a | S 3,769
+
+🔵 NAS100 26,952 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 62 | R 27,058 | S 26,912
+
+🔵 SP500 7,281 | ⚪ NEUTRAL 4/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

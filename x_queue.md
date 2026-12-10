@@ -3711,3 +3711,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:39
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:39
+```
+🔵 SP500 ▲ +22.8 pips in 5 min
+📊 Range 2.0x the H1 ATR
+📍 7,207 → 7,230
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:40
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:40
+```
+🟠 ETHUSD ▲ +22.5 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 1,466 → 1,489
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

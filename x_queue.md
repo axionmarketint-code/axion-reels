@@ -3988,3 +3988,46 @@ USD CPI - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-10 08:00
+```
+🚨 NEWS ALERT | USD CPI
+⏰ Release: 13:30 GMT
+📊 Forecast: 336.96
+📋 Previous: 337.48
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:31
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:31
+```
+🟠 BTCUSD ▼ -467.8 pips in 5 min
+📊 Range 1.7x the H1 ATR
+📍 48,457 → 47,989
+
+📰 Nearby news: 13:30 GMT USD CPI m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:31
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

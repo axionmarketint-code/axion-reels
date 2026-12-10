@@ -3623,3 +3623,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:38
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:38
+```
+💱 EURUSD ▲ +10.5 pips in 5 min
+📊 Range 1.9x the H1 ATR
+📍 1.08332 → 1.08437
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:38
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:38
+```
+💱 USDJPY ▼ -15.9 pips in 5 min
+📊 Range 1.7x the H1 ATR
+📍 161.547 → 161.388
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

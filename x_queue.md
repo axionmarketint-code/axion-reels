@@ -4119,3 +4119,39 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-10 08:32
+```
+💱 EURUSD ▼ -20.7 pips in 5 min
+📊 Range 2.9x the H1 ATR
+📍 1.08600 → 1.08393
+
+📰 Nearby news: 13:30 GMT USD CPI m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 09:33
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 09:33
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 09:36
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

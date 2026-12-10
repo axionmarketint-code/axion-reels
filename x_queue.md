@@ -3579,3 +3579,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:06
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:06
+```
+🟠 ETHUSD ▼ -30.1 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 1,508 → 1,478
+
+📰 Nearby news: 19:00 GMT USD Fed Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:37
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:37
+```
+💱 GBPUSD ▲ +11.8 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 1.29920 → 1.30038
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

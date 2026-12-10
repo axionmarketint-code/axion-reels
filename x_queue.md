@@ -4031,3 +4031,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-10 08:31
+```
+🟡 XAUUSD ▼ -280.2 pips in 5 min
+📊 Range 2.3x the H1 ATR
+📍 3,804 → 3,776
+
+📰 Nearby news: 13:30 GMT USD CPI m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:31
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:31
+```
+💱 GBPUSD ▼ -19.9 pips in 5 min
+📊 Range 2.9x the H1 ATR
+📍 1.30233 → 1.30034
+
+📰 Nearby news: 13:30 GMT USD CPI m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:32
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+

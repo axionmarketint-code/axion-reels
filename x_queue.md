@@ -3667,3 +3667,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-09 14:39
+```
+🚨 SHARP MOVE XAUUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:39
+```
+🟡 XAUUSD ▲ +209.8 pips in 5 min
+📊 Range 2.3x the H1 ATR
+📍 3,745 → 3,766
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:39
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-09 14:39
+```
+🔵 NAS100 ▲ +107.3 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 26,609 → 26,716
+
+📰 Nearby news: 19:30 GMT USD FOMC Press Conference
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

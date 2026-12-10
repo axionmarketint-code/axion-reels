@@ -3948,3 +3948,43 @@ USD CPI y/y - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-10 08:00
+```
+🚨 NEWS ALERT | USD CPI y/y
+⏰ Release: 13:30 GMT
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:00
+```
+USD Core CPI n.s.a. m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:00
+```
+🚨 NEWS ALERT | USD Core CPI n.s.a. m/m
+⏰ Release: 13:30 GMT
+📋 Previous: 0.20%
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 08:00
+```
+USD CPI - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

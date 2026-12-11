@@ -4306,3 +4306,19 @@ London: +1.10% | 46,255–47,120 | inside Asia range
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-11 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 25,976 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 46 | R 26,203 | S 25,729
+
+🔵 SP500 7,040 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 41 | R 7,087 | S 7,019
+
+🟠 BTCUSD 45,707 | 🔴 BEARISH 1/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

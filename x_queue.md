@@ -4155,3 +4155,46 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-10 09:36
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 26,906 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 61 | R 26,944 | S 26,845
+
+🔵 SP500 7,231 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 52 | R 7,237 | S 7,215
+
+🟠 BTCUSD 47,934 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 12:30
+```
+USD 30-Year Bond Auction - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-10 12:30
+```
+🚨 NEWS ALERT | USD 30-Year Bond Auction
+⏰ Release: 18:00 GMT
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

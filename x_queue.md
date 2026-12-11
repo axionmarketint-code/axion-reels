@@ -4230,3 +4230,18 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-11 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,709
+
+📊 Bias: BEARISH 3/10 🔴
+London: +0.25% | 3,699–3,715 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,754 / 3,778
+📍 S: 3,645 / 3,631
+📆 PDH 3,843 | PDL 3,682 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

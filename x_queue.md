@@ -4460,3 +4460,26 @@ London: -0.96% | 46,683–47,397 | broke Asia low
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-14 09:34
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-14 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 26,598 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 64 | R 26,737 | S 26,494
+
+🔵 SP500 7,110 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 54 | R 7,126 | S 7,078
+
+🟠 BTCUSD 46,678 | 🔴 BEARISH 1/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

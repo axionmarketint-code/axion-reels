@@ -4671,3 +4671,41 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-15 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,705 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 52 | R 3,712 | S 3,684
+
+🔵 NAS100 25,791 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 34 | R 26,203 | S 25,729
+
+🔵 SP500 6,910 | 🔴 BEARISH 1/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-15 16:30
+```
+EUR EU Leaders Summit - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-15 16:30
+```
+🚨 NEWS ALERT | EUR EU Leaders Summit
+⏰ Release: 22:00 GMT
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for EUR - Stronger / more hawkish than expected
+📈 EUR stronger. EURUSD tends to rise.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

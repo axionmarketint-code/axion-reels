@@ -4613,3 +4613,38 @@ London: +3.25% | 43,771–45,645 | inside Asia range
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-15 08:00
+```
+USD PPI m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-15 08:00
+```
+🚨 NEWS ALERT | USD PPI m/m
+⏰ Release: 13:30 GMT
+📊 Forecast: 0.40%
+📋 Previous: 0.30%
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-15 08:30
+```
+USD PPI m/m: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-15 09:35
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+

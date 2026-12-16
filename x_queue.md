@@ -4753,3 +4753,25 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 02:00
+```
+💱 GBPUSD ▼ -20.6 pips in 5 min
+📊 Range 2.2x the H1 ATR
+📍 1.28136 → 1.27930
+
+📰 Nearby news: 22:00 GMT EUR EU Leaders Summit
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 02:01
+```
+GBP CPI y/y: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -4709,3 +4709,47 @@ A market-moving economic release for this currency.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,680 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 44 | R 3,712 | S 3,676
+
+🔵 NAS100 26,025 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 51 | R 26,203 | S 25,988
+
+🔵 SP500 6,941 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 01:31
+```
+GBP CPI y/y - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 01:31
+```
+🚨 NEWS ALERT | GBP CPI y/y
+⏰ Release: 07:00 GMT
+📊 Forecast: 2.70%
+📋 Previous: 3.10%
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 02:00
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

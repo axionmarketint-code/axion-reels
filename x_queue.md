@@ -4947,3 +4947,10 @@ USD Retail Sales m/m: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 08:30
+```
+USD Core Retail Sales m/m: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

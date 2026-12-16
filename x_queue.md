@@ -4954,3 +4954,39 @@ USD Core Retail Sales m/m: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 25,972 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 47 | R 26,107 | S 25,954
+
+🔵 SP500 6,903 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 37 | R 6,953 | S 6,865
+
+🟠 BTCUSD 43,300 | 🔴 BEARISH 1/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 10:00
+```
+USD EIA Crude Oil Stocks Change - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 10:00
+```
+🚨 NEWS ALERT | USD EIA Crude Oil Stocks Change
+⏰ Release: 15:30 GMT
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

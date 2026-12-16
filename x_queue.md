@@ -4775,3 +4775,19 @@ GBP CPI y/y: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,669
+
+📊 Bias: BEARISH 2/10 🔴
+London: -0.18% | 3,669–3,678 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,712 / 3,727
+📍 S: 3,654 / 3,641
+📆 PDH 3,727 | PDL 3,653
+⚙️ RSI 40 | ATR 14.43 | Vol: Normal ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

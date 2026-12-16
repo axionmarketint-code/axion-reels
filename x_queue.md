@@ -4835,3 +4835,19 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.07151 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 31 | R 1.07453 | S n/a
+
+💱 GBPUSD 1.27726 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 27 | R 1.28482 | S n/a
+
+💱 USDJPY 162.070 | 🟢 BULLISH 8/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -4903,3 +4903,47 @@ USD Retail Sales m/m - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 08:00
+```
+🚨 NEWS ALERT | USD Retail Sales m/m
+⏰ Release: 13:30 GMT
+📊 Forecast: 0.30%
+📋 Previous: 0.20%
+
+💡 WHAT IT IS
+Shows consumer spending power and confidence, a major driver of economic growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 08:00
+```
+USD Core Retail Sales m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 08:00
+```
+🚨 NEWS ALERT | USD Core Retail Sales m/m
+⏰ Release: 13:30 GMT
+📊 Forecast: 1.30%
+📋 Previous: 0.60%
+
+💡 WHAT IT IS
+Shows consumer spending power and confidence, a major driver of economic growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 08:30
+```
+USD Retail Sales m/m: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

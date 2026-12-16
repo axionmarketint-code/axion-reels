@@ -4791,3 +4791,47 @@ London: -0.18% | 3,669–3,678 | broke Asia low
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-16 04:18
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 04:18
+```
+🟠 BTCUSD ▼ -720.4 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 44,178 → 43,458
+
+📰 Nearby news: 22:00 GMT EUR EU Leaders Summit
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 04:18
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-16 04:18
+```
+🟠 ETHUSD ▼ -25.1 pips in 5 min
+📊 Range 1.9x the H1 ATR
+📍 1,378 → 1,353
+
+📰 Nearby news: 22:00 GMT EUR EU Leaders Summit
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

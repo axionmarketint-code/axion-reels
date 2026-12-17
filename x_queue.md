@@ -5202,3 +5202,45 @@ Central-bank policy or guidance. Tone and rate expectations can reprice currenci
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 07:45
+```
+EUR ECB Interest Rate Decision - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:45
+```
+🚨 NEWS ALERT | EUR ECB Interest Rate Decision
+⏰ Release: 13:15 GMT
+📋 Previous: 2.65%
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:49
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:49
+```
+💱 USDJPY ▼ -16.9 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 161.728 → 161.559
+
+📰 Nearby news: 13:15 GMT EUR ECB Deposit Facility Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

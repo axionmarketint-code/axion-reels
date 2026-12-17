@@ -5355,3 +5355,41 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 09:54
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 09:54
+```
+🟠 BTCUSD ▲ +682.3 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 45,337 → 46,019
+
+📰 Nearby news: 15:15 GMT EUR ECB President Lagarde Speech
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,024 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 80 | R 27,038 | S 26,681
+
+🔵 SP500 7,119 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 80 | R 7,126 | S 7,078
+
+🟠 BTCUSD 45,947 | ⚪ NEUTRAL 5/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

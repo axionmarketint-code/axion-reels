@@ -5072,3 +5072,19 @@ EUR CPI y/y: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.07010 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 57 | R 1.07453 | S n/a
+
+💱 GBPUSD 1.27802 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 56 | R 1.28482 | S 1.27353
+
+💱 USDJPY 161.949 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

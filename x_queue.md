@@ -5244,3 +5244,44 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 08:00
+```
+USD Philadelphia Fed Manufacturing Index - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 08:00
+```
+🚨 NEWS ALERT | USD Philadelphia Fed Manufacturing Index
+⏰ Release: 13:30 GMT
+📊 Forecast: 1.80
+📋 Previous: 6.30
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 08:15
+```
+EUR ECB Monetary Policy Press Conference - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 08:15
+```
+🚨 NEWS ALERT | EUR ECB Monetary Policy Press Conference
+⏰ Release: 13:45 GMT
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

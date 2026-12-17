@@ -5108,3 +5108,47 @@ Central-bank policy or guidance. Tone and rate expectations can reprice currenci
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 07:00
+```
+🚨 SHARP MOVE GBPUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:00
+```
+💱 GBPUSD ▼ -39.1 pips in 5 min
+📊 Range 5.0x the H1 ATR
+📍 1.27839 → 1.27448
+
+📰 Nearby news: 12:00 GMT GBP BoE Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:00
+```
+GBP BoE Interest Rate Decision: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,683
+
+📊 Bias: BEARISH 3/10 🔴
+London: +0.08% | 3,670–3,689 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,685 / 3,712
+📍 S: 3,676 / 3,654
+📆 PDH 3,706 | PDL 3,614 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

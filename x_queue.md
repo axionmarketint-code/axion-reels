@@ -5152,3 +5152,53 @@ London: +0.08% | 3,670–3,689 | broke Asia high
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 26,761
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +0.71% | 26,548–26,807 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 26,815 / 26,944
+📍 S: 26,681 / 26,613
+📆 PDH 26,390 | PDL 25,557 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 45,786
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: +1.27% | 44,807–45,845 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 45,854 / 46,164
+📍 S: 45,645 / 45,049
+📆 PDH 45,386 | PDL 42,501 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:45
+```
+EUR ECB Deposit Facility Rate Decision - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 07:45
+```
+🚨 NEWS ALERT | EUR ECB Deposit Facility Rate Decision
+⏰ Release: 13:15 GMT
+📋 Previous: 2.50%
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

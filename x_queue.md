@@ -5285,3 +5285,31 @@ Central-bank policy or guidance. Tone and rate expectations can reprice currenci
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 08:15
+```
+EUR ECB Deposit Facility Rate Decision: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 08:15
+```
+EUR ECB Interest Rate Decision: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 08:31
+```
+USD Philadelphia Fed Manufacturing Index: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 09:32
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+

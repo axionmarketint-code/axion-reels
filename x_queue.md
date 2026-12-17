@@ -5044,3 +5044,24 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 04:30
+```
+EUR CPI y/y - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 04:30
+```
+🚨 NEWS ALERT | EUR CPI y/y
+⏰ Release: 10:00 GMT
+📊 Forecast: 3.80%
+📋 Previous: 3.80%
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

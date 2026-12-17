@@ -5065,3 +5065,10 @@ Measures price pressure in the economy. It drives interest-rate expectations, wh
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 05:01
+```
+EUR CPI y/y: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

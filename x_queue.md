@@ -5088,3 +5088,23 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 06:30
+```
+GBP BoE Interest Rate Decision - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 06:30
+```
+🚨 NEWS ALERT | GBP BoE Interest Rate Decision
+⏰ Release: 12:00 GMT
+📋 Previous: 4.25%
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

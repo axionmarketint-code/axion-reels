@@ -5570,3 +5570,17 @@ London: -0.60% | 44,202–44,900 | broke Asia low
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-18 09:32
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-18 09:34
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+

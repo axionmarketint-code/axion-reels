@@ -5584,3 +5584,33 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-18 09:44
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-18 09:45
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-18 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,396 | 🟢 BULLISH 8/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 68 | R 27,463 | S 27,111
+
+🔵 SP500 7,226 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 73 | R 7,237 | S 7,215
+
+🟠 BTCUSD 44,847 | 🔴 BEARISH 2/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

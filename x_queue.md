@@ -5451,3 +5451,10 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 22:40
+```
+JPY BoJ Interest Rate Decision: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

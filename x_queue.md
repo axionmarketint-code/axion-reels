@@ -5458,3 +5458,23 @@ JPY BoJ Interest Rate Decision: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-18 01:00
+```
+JPY BoJ Press Conference - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-18 01:00
+```
+🚨 NEWS ALERT | JPY BoJ Press Conference
+⏰ Release: 06:30 GMT
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+
+🟢 POSITIVE for JPY - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

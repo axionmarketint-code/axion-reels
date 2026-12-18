@@ -5429,3 +5429,25 @@ Central-bank policy or guidance. Tone and rate expectations can reprice currenci
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 21:54
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 21:54
+```
+💱 USDJPY ▲ +28.5 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 161.048 → 161.333
+
+📰 Nearby news: 02:30 GMT JPY BoJ Interest Rate Decision
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

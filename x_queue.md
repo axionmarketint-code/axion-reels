@@ -5409,3 +5409,23 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-17 21:00
+```
+JPY BoJ Interest Rate Decision - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-17 21:00
+```
+🚨 NEWS ALERT | JPY BoJ Interest Rate Decision
+⏰ Release: 02:30 GMT
+📋 Previous: 1.25%
+
+💡 WHAT IT IS
+Central-bank policy or guidance. Tone and rate expectations can reprice currencies, gold and crypto quickly.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

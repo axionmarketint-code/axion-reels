@@ -5693,3 +5693,66 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-21 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,658 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 48 | R 3,663 | S 3,654
+
+🔵 NAS100 28,004 | 🟢 BULLISH 8/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 74 | R n/a | S 27,733
+
+🔵 SP500 7,334 | 🟢 BULLISH 8/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-21 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,644
+
+📊 Bias: BEARISH 2/10 🔴
+London: -0.19% | 3,641–3,652 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,663 / 3,685
+📍 S: 3,641 / 3,628
+📆 PDH 3,712 | PDL 3,628
+⚙️ RSI 45 | ATR 14.94 | Vol: Normal ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-21 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.06981 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 52 | R 1.07222 | S 1.06835
+
+💱 GBPUSD 1.27763 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 48 | R 1.27824 | S 1.27727
+
+💱 USDJPY 161.589 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-21 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,639
+
+📊 Bias: BEARISH 2/10 🔴
+London: -0.34% | 3,638–3,652 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,663 / 3,685
+📍 S: 3,628 / 3,614
+📆 PDH 3,712 | PDL 3,628 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -5833,3 +5833,48 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-22 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,599 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 37 | R 3,630 | S n/a
+
+🔵 NAS100 27,769 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 45 | R 27,952 | S 27,733
+
+🔵 SP500 7,354 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 01:31
+```
+GBP GDP q/q - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 01:31
+```
+🚨 NEWS ALERT | GBP GDP q/q
+⏰ Release: 07:00 GMT
+📊 Forecast: 0.80%
+📋 Previous: 0.50%
+
+💡 WHAT IT IS
+Measures the size and speed of economic growth. Stronger growth usually supports the currency.
+
+🟢 POSITIVE for GBP - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 01:31
+```
+GBP GDP y/y - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

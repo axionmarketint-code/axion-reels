@@ -5801,3 +5801,35 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-21 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,798 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 49 | R 27,952 | S 27,733
+
+🔵 SP500 7,343 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 66 | R 7,345 | S 7,298
+
+🟠 BTCUSD 45,206 | 🔴 BEARISH 1/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-21 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,618 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 33 | R 3,663 | S 3,614
+
+🔵 NAS100 27,910 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 58 | R 27,952 | S 27,733
+
+🔵 SP500 7,361 | 🟢 BULLISH 8/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -5878,3 +5878,48 @@ GBP GDP y/y - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-22 01:31
+```
+🚨 NEWS ALERT | GBP GDP y/y
+⏰ Release: 07:00 GMT
+📊 Forecast: 1.30%
+📋 Previous: 1.40%
+
+💡 WHAT IT IS
+Measures the size and speed of economic growth. Stronger growth usually supports the currency.
+
+🟢 POSITIVE for GBP - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 02:01
+```
+GBP GDP q/q: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 02:01
+```
+GBP GDP y/y: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,597
+
+📊 Bias: BEARISH 1/10 🔴
+London: +0.03% | 3,589–3,601 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,628 / 3,663
+📍 S: n/a
+📆 PDH 3,690 | PDL 3,612
+⚙️ RSI 33 | ATR 12.57 | Vol: Normal ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -5985,3 +5985,46 @@ London: +1.17% | 44,827–45,731 | inside Asia range
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-22 07:45
+```
+USD ADP Nonfarm Employment Change - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 07:45
+```
+🚨 NEWS ALERT | USD ADP Nonfarm Employment Change
+⏰ Release: 13:15 GMT
+📊 Forecast: 47.00
+📋 Previous: 76.00
+
+💡 WHAT IT IS
+Measures the strength of the labour market, a key input for central-bank policy and economic growth.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 09:30
+```
+USD CB Consumer Confidence Index - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 09:30
+```
+🚨 NEWS ALERT | USD CB Consumer Confidence Index
+⏰ Release: 15:00 GMT
+📊 Forecast: 111.80
+📋 Previous: 103.30
+
+💡 WHAT IT IS
+Shows consumer spending power and confidence, a major driver of economic growth.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

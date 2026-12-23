@@ -6110,3 +6110,57 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-22 17:32
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,591 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 47 | R 3,612 | S 3,568
+
+🔵 NAS100 27,422 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 38 | R 27,463 | S 27,330
+
+🔵 SP500 7,311 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,606
+
+📊 Bias: BEARISH 3/10 🔴
+London: -0.12% | 3,603–3,610 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,612 / 3,622
+📍 S: 3,583 / 3,568
+📆 PDH 3,630 | PDL 3,568 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.06880 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 43 | R 1.06910 | S 1.06835
+
+💱 GBPUSD 1.27683 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 44 | R 1.27736 | S 1.27664
+
+💱 USDJPY 161.739 | 🟢 BULLISH 8/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

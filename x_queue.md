@@ -6028,3 +6028,48 @@ Shows consumer spending power and confidence, a major driver of economic growth.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-22 09:33
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 09:33
+```
+🔵 SP500 ▼ -16.3 pips in 5 min
+📊 Range 1.6x the H1 ATR
+📍 7,331 → 7,314
+
+📰 Nearby news: 15:00 GMT USD CB Consumer Confidence Index
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,492 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 30 | R 27,952 | S 27,218
+
+🔵 SP500 7,314 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 38 | R 7,325 | S 7,298
+
+🟠 BTCUSD 45,476 | 🔴 BEARISH 3/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 10:01
+```
+USD CB Consumer Confidence Index: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

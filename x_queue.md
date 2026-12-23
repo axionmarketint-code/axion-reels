@@ -6073,3 +6073,40 @@ USD CB Consumer Confidence Index: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-22 15:27
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 15:28
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,600 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 48 | R 3,622 | S 3,568
+
+🔵 NAS100 27,569 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 45 | R 27,952 | S 27,318
+
+🔵 SP500 7,333 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-22 17:32
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

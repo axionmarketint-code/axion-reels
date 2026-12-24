@@ -6164,3 +6164,55 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-23 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,599
+
+📊 Bias: BEARISH 2/10 🔴
+London: -0.31% | 3,598–3,613 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,612 / 3,622
+📍 S: 3,583 / 3,568
+📆 PDH 3,630 | PDL 3,568 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,543
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: -0.23% | 27,523–27,608 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 27,621 / 27,676
+📍 S: 27,330 / 27,218
+📆 PDH 28,019 | PDL 27,318 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 47,359
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: -0.15% | 47,025–47,468 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 47,429 / 49,572
+📍 S: 46,719 / 46,250
+📆 PDH 48,221 | PDL 44,636 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 08:00
+```
+USD Durable Goods Orders m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

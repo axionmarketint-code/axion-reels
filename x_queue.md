@@ -6259,3 +6259,49 @@ USD Core PCE Price Index y/y - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-23 12:36
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,621 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 59 | R 3,628 | S 3,614
+
+🔵 NAS100 27,887 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 66 | R 27,952 | S 27,733
+
+🔵 SP500 7,388 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-23 17:00
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,655 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 68 | R 3,663 | S 3,653
+
+🔵 NAS100 27,913 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 63 | R 27,952 | S 27,804
+
+🔵 SP500 7,400 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

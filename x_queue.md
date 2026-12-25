@@ -6446,3 +6446,46 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-24 16:01
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD (closed) 3,637 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 49 | R 3,662 | S 3,628
+
+🔵 NAS100 (closed) 27,997 | 🟢 BULLISH 8/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 63 | R 28,019 | S 27,868
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 18:00
+```
+JPY Tokyo CPI excl. Food and Energy y/y - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 18:00
+```
+🚨 NEWS ALERT | JPY Tokyo CPI excl. Food and Energy y/y
+⏰ Release: 23:30 GMT
+📊 Forecast: 2.70%
+📋 Previous: 2.50%
+
+💡 WHAT IT IS
+Measures price pressure in the economy. It drives interest-rate expectations, which move currencies, gold and crypto.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 18:30
+```
+JPY Tokyo CPI excl. Food and Energy y/y: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+

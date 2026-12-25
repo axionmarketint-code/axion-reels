@@ -6489,3 +6489,65 @@ JPY Tokyo CPI excl. Food and Energy y/y: RESULT
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-25 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD (closed) 3,637 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 49 | R 3,662 | S 3,628
+
+🔵 NAS100 (closed) 27,997 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 63 | R 28,019 | S 27,868
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-25 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,637
+⏸️ Market closed - levels as of the last session
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: n/a
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,662 / 3,685
+📍 S: 3,628 / 3,614
+📆 PDH 3,626 | PDL 3,568 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-25 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD (closed) 1.07008 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 59 | R 1.07048 | S 1.06937
+
+💱 GBPUSD (closed) 1.27829 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 55 | R 1.27853 | S 1.27773
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-25 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,637
+⏸️ Market closed - levels as of the last session
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: n/a
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,662 / 3,685
+📍 S: 3,628 / 3,614
+📆 PDH 3,626 | PDL 3,568 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

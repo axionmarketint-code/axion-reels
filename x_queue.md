@@ -6366,3 +6366,46 @@ London: +0.18% | 27,895–28,024 | broke Asia high
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-24 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 48,379
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +1.18% | 47,793–48,468 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▼
+📍 R: 49,572
+📍 S: 46,902 / 46,719
+📆 PDH 49,572 | PDL 46,125 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 08:00
+```
+USD Initial Jobless Claims - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 08:00
+```
+🚨 NEWS ALERT | USD Initial Jobless Claims
+⏰ Release: 13:30 GMT
+📊 Forecast: 184.00
+📋 Previous: 181.00
+
+💡 WHAT IT IS
+Measures the strength of the labour market, a key input for central-bank policy and economic growth.
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-24 09:31
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+

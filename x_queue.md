@@ -6551,3 +6551,57 @@ London: n/a
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-25 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,997
+⏸️ Market closed - levels as of the last session
+
+📊 Bias: BULLISH 7/10 🟢
+London: n/a
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 28,019 / 28,074
+📍 S: 27,868 / 27,804
+📆 PDH 27,946 | PDL 27,330 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-25 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 50,385
+
+📊 Bias: BULLISH 7/10 🟢
+London: +1.12% | 49,587–50,680 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▼
+📍 R: n/a
+📍 S: 48,193 / 46,902
+📆 PDH 49,952 | PDL 46,902 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-25 08:01
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-25 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 (closed) 27,997 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 63 | R 28,019 | S 27,868
+
+🔵 SP500 (closed) 7,434 | 🟢 BULLISH 8/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 80 | R n/a | S 7,384
+
+🟠 BTCUSD 49,423 | ⚪ NEUTRAL 5/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

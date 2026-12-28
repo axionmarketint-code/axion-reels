@@ -6627,3 +6627,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-27 18:20
+```
+JPY Retail Sales m/m - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-27 18:20
+```
+🚨 NEWS ALERT | JPY Retail Sales m/m
+⏰ Release: 23:50 GMT
+📊 Forecast: -1.60%
+📋 Previous: 1.80%
+
+💡 WHAT IT IS
+Shows consumer spending power and confidence, a major driver of economic growth.
+
+🟢 POSITIVE for JPY - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-27 18:35
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-27 18:35
+```
+🔵 NAS100 ▼ -93.2 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 27,924 → 27,830
+
+📰 Nearby news: 23:50 GMT JPY Retail Sales m/m
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+

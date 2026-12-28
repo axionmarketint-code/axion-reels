@@ -6671,3 +6671,40 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-27 18:50
+```
+JPY Retail Sales m/m: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-27 20:42
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-28 01:30
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,606 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 43 | R 3,612 | S 3,583
+
+🔵 NAS100 27,828 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 43 | R 27,952 | S 27,804
+
+🔵 SP500 7,416 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-28 02:12
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

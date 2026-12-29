@@ -6762,3 +6762,56 @@ London: -0.07% | 3,591–3,605 | inside Asia range
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-28 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,720
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +0.18% | 27,668–27,803 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 27,952 / 28,019
+📍 S: 27,625 / 27,446
+📆 PDH 28,140 | PDL 27,804 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-28 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 48,184
+
+📊 Bias: BEARISH 3/10 🔴
+London: +0.39% | 47,910–48,442 | inside Asia range
+📈 Trend: H1 ▼ | H4 ▬ | D1 ▬
+📍 R: 49,466 / 49,731
+📍 S: 47,687 / 46,902
+📆 PDH 50,395 | PDL 48,961 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-28 09:36
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-28 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,800 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 46 | R 27,952 | S 27,760
+
+🔵 SP500 7,399 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 46 | R 7,404 | S 7,391
+
+🟠 BTCUSD 48,536 | ⚪ NEUTRAL 5/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

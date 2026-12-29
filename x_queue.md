@@ -6815,3 +6815,58 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-28 16:00
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,593 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 43 | R 3,612 | S 3,585
+
+🔵 NAS100 27,940 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 58 | R 27,952 | S 27,868
+
+🔵 SP500 7,427 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 01:30
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,615 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 58 | R 3,622 | S 3,614
+
+🔵 NAS100 27,998 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 59 | R 28,019 | S 27,892
+
+🔵 SP500 7,434 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 03:11
+```
+🚨 SHARP MOVE EURUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,618
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: +0.15% | 3,611–3,622 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,622 / 3,628
+📍 S: 3,614 / 3,607
+📆 PDH 3,644 | PDL 3,582
+⚙️ RSI 55 | ATR 10.83 | Vol: Normal ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -6870,3 +6870,64 @@ London: +0.15% | 3,611–3,622 | broke Asia high
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-29 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD 1.06782 | 🔴 BEARISH 2/10
+   H1 ▼ H4 ▼ D1 ▼ | RSI 46 | R 1.06825 | S 1.06742
+
+💱 GBPUSD 1.27888 | ⚪ NEUTRAL 5/10
+   H1 ▲ H4 ▬ D1 ▼ | RSI 56 | R 1.27901 | S 1.27773
+
+💱 USDJPY 162.697 | 🟢 BULLISH 9/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,591
+
+📊 Bias: BEARISH 1/10 🔴
+London: -0.59% | 3,584–3,624 | swept both Asia extremes
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,612 / 3,622
+📍 S: 3,585 / 3,568
+📆 PDH 3,644 | PDL 3,582 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,871
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: -0.35% | 27,827–28,014 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 27,952 / 27,997
+📍 S: 27,804 / 27,760
+📆 PDH 28,038 | PDL 27,625 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 07:31
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 48,397
+
+📊 Bias: BEARISH 3/10 🔴
+London: -0.22% | 48,162–48,851 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 48,945 / 49,292
+📍 S: 48,233 / 47,687
+📆 PDH 49,926 | PDL 47,687 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

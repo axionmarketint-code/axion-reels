@@ -6931,3 +6931,49 @@ London: -0.22% | 48,162–48,851 | broke Asia low
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-29 09:31
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,929 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 54 | R 27,952 | S 27,892
+
+🔵 SP500 7,423 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 53 | R 7,433 | S 7,415
+
+🟠 BTCUSD 48,410 | 🔴 BEARISH 3/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 16:00
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,542 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 21 | R 3,612 | S n/a
+
+🔵 NAS100 27,785 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 39 | R 27,952 | S 27,760
+
+🔵 SP500 7,402 | ⚪ NEUTRAL 5/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 17:00
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+

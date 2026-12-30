@@ -6977,3 +6977,40 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-29 21:35
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-29 23:44
+```
+🚨 SHARP MOVE USDJPY
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 00:15
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 01:30
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD 3,571 | 🔴 BEARISH 2/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 48 | R 3,612 | S 3,568
+
+🔵 NAS100 27,915 | 🟢 BULLISH 7/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 57 | R 27,952 | S 27,892
+
+🔵 SP500 7,416 | 🟢 BULLISH 7/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

@@ -7077,3 +7077,47 @@ London: +0.23% | 27,811–27,938 | broke Asia high
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-30 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 48,635
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: +0.04% | 48,526–48,982 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▼
+📍 R: 48,945 / 49,292
+📍 S: 48,233 / 47,726
+📆 PDH 49,292 | PDL 47,726 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 09:15
+```
+USD MNI Chicago Business Barometer - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 09:15
+```
+🚨 NEWS ALERT | USD MNI Chicago Business Barometer
+⏰ Release: 14:45 GMT
+📊 Forecast: 59.40
+📋 Previous: 57.40
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 09:46
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+

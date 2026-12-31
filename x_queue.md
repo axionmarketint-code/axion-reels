@@ -7174,3 +7174,39 @@ A market-moving economic release for this currency.
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-30 10:30
+```
+USD EIA Crude Oil Stocks Change: RESULT
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 10:36
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 10:36
+```
+🔵 NAS100 ▼ -88.3 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 27,760 → 27,672
+
+📰 Nearby news: 15:30 GMT USD EIA Crude Oil Stocks Change
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 10:36
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+

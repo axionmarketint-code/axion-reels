@@ -7121,3 +7121,56 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-30 09:46
+```
+🔵 NAS100 ▲ +67.5 pips in 5 min
+📊 Range 1.5x the H1 ATR
+📍 27,818 → 27,885
+
+📰 Nearby news: 14:45 GMT USD MNI Chicago Business Barometer
+
+👀 Expect wide spreads and fast reversals. Avoid chasing the move.
+
+🔔 Join our FREE daily setups
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,877 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 51 | R 27,887 | S 27,868
+
+🔵 SP500 7,400 | ⚪ NEUTRAL 6/10
+   H1 ▬ H4 ▲ D1 ▬ | RSI 44 | R 7,404 | S 7,391
+
+🟠 BTCUSD 49,126 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 10:00
+```
+USD EIA Crude Oil Stocks Change - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-30 10:00
+```
+🚨 NEWS ALERT | USD EIA Crude Oil Stocks Change
+⏰ Release: 15:30 GMT
+📊 Forecast: 2.48
+📋 Previous: 0.83
+
+💡 WHAT IT IS
+A market-moving economic release for this currency.
+
+🟢 POSITIVE for USD - HIGHER than forecast ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

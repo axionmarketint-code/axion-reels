@@ -7353,3 +7353,46 @@ USD Initial Jobless Claims - coming up
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-31 08:00
+```
+🚨 NEWS ALERT | USD Initial Jobless Claims
+⏰ Release: 13:30 GMT
+
+💡 WHAT IT IS
+Measures the strength of the labour market, a key input for central-bank policy and economic growth.
+
+🟢 POSITIVE for USD - Stronger / more hawkish than expected ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-31 09:33
+```
+🚨 SHARP MOVE SP500
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-31 09:34
+```
+🚨 SHARP MOVE NAS100
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-31 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 27,446 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 39 | R 27,515 | S 27,396
+
+🔵 SP500 7,302 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 34 | R 7,325 | S 7,300
+
+🟠 BTCUSD 50,717 | ⚪ NEUTRAL 6/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

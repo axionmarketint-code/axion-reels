@@ -7301,3 +7301,55 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-31 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,556
+
+📊 Bias: BEARISH 3/10 🔴
+London: -0.23% | 3,548–3,574 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▼ | D1 ▼
+📍 R: 3,559 / 3,573
+📍 S: 3,537 / 3,514
+📆 PDH 3,573 | PDL 3,514 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-31 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,409
+
+📊 Bias: BEARISH 3/10 🔴
+London: -0.25% | 27,389–27,515 | broke Asia low
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▬
+📍 R: 27,463 / 27,621
+📍 S: 27,396 / 27,330
+📆 PDH 27,961 | PDL 27,396 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-31 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 50,912
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: -0.67% | 50,680–51,298 | inside Asia range
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▼
+📍 R: 51,460
+📍 S: 49,281 / 48,961
+📆 PDH 49,233 | PDL 47,692 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2026-12-31 08:00
+```
+USD Initial Jobless Claims - coming up
+
+Full update: t.me/AXIONMarketUpdates
+```
+

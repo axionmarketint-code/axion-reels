@@ -7396,3 +7396,65 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2026-12-31 16:00
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD 3,572 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 55 | R 3,579 | S 3,568
+
+🔵 NAS100 27,263 | 🔴 BEARISH 3/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 38 | R 27,515 | S 27,218
+
+🔵 SP500 7,264 | 🔴 BEARISH 3/10 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 01:31
+```
+📊 AXION | Asia Wrap
+⏱️ 06:30 GMT
+
+🟡 XAUUSD (closed) 3,577 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 55 | R 3,579 | S 3,568
+
+🔵 NAS100 (closed) 27,242 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 38 | R 27,515 | S 27,218
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 03:30
+```
+🟡 XAUUSD | London Open Gold
+⏱️ 08:30 GMT | Price 3,577
+⏸️ Market closed - levels as of the last session
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: n/a
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,579 / 3,594
+📍 S: 3,568 / 3,548
+📆 PDH 3,573 | PDL 3,514 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 05:30
+```
+📊 AXION | Forex Watch
+⏱️ 10:30 GMT
+
+💱 EURUSD (closed) 1.05398 | 🔴 BEARISH 1/10
+   H1 ▼ H4 ▼ D1 ▼ | RSI 24 | R 1.06012 | S n/a
+
+💱 GBPUSD (closed) 1.26660 | 🔴 BEARISH 1/10
+   H1 ▬ H4 ▼ D1 ▼ | RSI 33 | R 1.27029 | S 1.26600
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+

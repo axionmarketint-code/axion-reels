@@ -7512,3 +7512,47 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2027-01-01 09:34
+```
+🚨 SHARP MOVE ETHUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 10:00
+```
+📊 AXION | US Session Check
+⏱️ 15:00 GMT
+
+🔵 NAS100 (closed) 27,242 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 38 | R 27,515 | S 27,218
+
+🔵 SP500 (closed) 7,254 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 34 | R 7,325 | S 7,221
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 16:00
+```
+📊 AXION | NY Close Recap
+⏱️ 21:00 GMT
+
+🟡 XAUUSD (closed) 3,577 | ⚪ NEUTRAL 5/10
+   H1 ▬ H4 ▬ D1 ▼ | RSI 55 | R 3,579 | S 3,568
+
+🔵 NAS100 (closed) 27,242 | ⚪ NEUTRAL 4/10
+   H1 ▬ H4 ▬ D1 ▬ | RSI 38 | R 27,515 | S 27,218
+ ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 16:07
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+

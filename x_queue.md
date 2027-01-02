@@ -7458,3 +7458,57 @@ Full update: t.me/AXIONMarketUpdates
 Full update: t.me/AXIONMarketUpdates
 ```
 
+### 2027-01-01 07:30
+```
+🟡 XAUUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 3,577
+⏸️ Market closed - levels as of the last session
+
+📊 Bias: NEUTRAL 5/10 ⚪
+London: n/a
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▼
+📍 R: 3,579 / 3,594
+📍 S: 3,568 / 3,548
+📆 PDH 3,573 | PDL 3,514 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 07:30
+```
+🔵 NAS100 | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 27,242
+⏸️ Market closed - levels as of the last session
+
+📊 Bias: NEUTRAL 4/10 ⚪
+London: n/a
+📈 Trend: H1 ▬ | H4 ▬ | D1 ▬
+📍 R: 27,515 / 27,621
+📍 S: 27,218 / 27,035
+📆 PDH 27,961 | PDL 27,396 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 07:30
+```
+🟠 BTCUSD | NY Pre-Open Briefing
+⏱️ 12:30 GMT | Price 49,459
+
+📊 Bias: NEUTRAL 6/10 ⚪
+London: +0.09% | 49,366–49,649 | broke Asia high
+📈 Trend: H1 ▬ | H4 ▲ | D1 ▬
+📍 R: 49,543 / 49,719
+📍 S: 49,281 / 49,132
+📆 PDH 51,695 | PDL 48,796 ...
+
+Full update: t.me/AXIONMarketUpdates
+```
+
+### 2027-01-01 09:34
+```
+🚨 SHARP MOVE BTCUSD
+
+Full update: t.me/AXIONMarketUpdates
+```
+
